@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>경기냉난시스템</title>
+    <link rel="stylesheet" href="cs/style.css">
+</head>
+
+<body>
+    <!-- 헤더 -->
+    <header class="topbar">
+        <div class="top-inner-frame">
+            <div class="top-inner-menu">
+                <ul class="top-menu">
+                    <li class="xans-element- xans-layout xans-layout-bookmark "><img src="image/13475554.png" alt=""
+                            onclick="winPop(this.href); return false;"><i class="xi-star-o"></i>
+                        <hr class="top-hr">즐겨찾기</a>
+                    </li>
+                    <a class="top-li"> | </a>
+                    <li class="xans-element- xans-layout xans-layout-shortcut "><img
+                            src="image/free-icon-bookmark-16860430.png" alt=""
+                            onclick="winPop(this.href); return false;"><i class="xi-bookmark-o"></i>
+                        <hr class="top-hr">바로가기</a>
+                    </li>
+                </ul>
+                <ul class="top-menu-left">
+                    <li class="xans-element- xans-layout xans-layout-bookmark "><a href=""
+                            onclick="winPop(this.href); return false;"><i class="xi-star-o"></i>로그인
+                        </a>
+                    </li>
+                    <a class="top-lii"> | </a>
+                    <li class="xans-element- xans-layout xans-layout-bookmark "><a href=""
+                            onclick="winPop(this.href); return false;"><i class="xi-star-o"></i>회원가입
+                        </a>
+                    </li>
+                    <a class="top-lii"> | </a>
+                    <li class="xans-element- xans-layout xans-layout-shortcut "><a alt=""
+                            onclick="winPop(this.href); return false;"><i class="xi-bookmark-o"></i>장바구니
+                            <span class="xans-element- xans-layout xans-layout-orderbasketcount count ">0</span>
+                        </a>
+                    </li>
+                    <a class="top-lii"> | </a>
+                    <li class="xans-element- xans-layout xans-layout-shortcut ">
+                        <a alt="" onclick="winPop(this.href); return false;"><i class="xi-bookmark-o"></i>마이샵
+                        </a>
+                    </li>
+                    <a class="top-lii"> | </a>
+                    <li class="xans-element- xans-layout xans-layout-shortcut "><a alt=""
+                            onclick="winPop(this.href); return false;"><i class="xi-bookmark-o"></i>커뮤니티
+                        </a>
+                    </li>
+                    <a class="top-lii"> | </a>
+                    <li class="xans-element- xans-layout xans-layout-shortcut "><a alt=""
+                            onclick="winPop(this.href); return false;"><i class="xi-bookmark-o"></i>상품Q&A
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!--       <button onclick="addToCart()">상품 담기</button>-->
+        <div class="inner">
+            <div class="top-inner">
+                <div class="logo">
+                    <a href="#">
+                        <img src="image/logo_off.png" alt="" class="logo-off">
+                        <img src="image/logo_on.png" alt="" class="logo-on">
+                    </a>
+                </div>
+
+                <div class="search">
+                    <form id="searchForm" action="search.html" method="get">
+                        <input type="search" id="searchInput" name="q" placeholder="검색어를 입력하세요" />
+                        <button type="submit">
+                            <img src="image/free-icon-search-149852.png" alt="검색">
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 네비게이션 -->
+    <nav class="mainnav" aria-label="main navigation">
+        <div class="container">
+            <div class="menu-btn">카테고리 전체보기</div>
+            <a href="#">인사말</a>
+            <a href="#">제품안내</a>
+            <a href="#" class="cases">설치사례</a>
+            <a href="#">온라인문의</a>
+            <a href="#">찾아오시는길</a>
+        </div>
+    </nav>
+
+    <!-- 메인 레이아웃 -->
+    <div class="wrap">
+        <!-- 사이드바 -->
+        <div class="left">
+            <aside class="sidebar">
+                <div class="cat-box">
+                    <div class="cat-title">카테고리 전체보기</div>
+                    <ul class="cat-list">
+                        <li>대형건물용 시스템에어컨</li>
+                        <li>중소건물용 시스템에어컨</li>
+                        <li>주거용 시스템에어컨</li>
+                        <li>바닥난방/급탕</li>
+                        <li>환기 솔루션</li>
+                        <li>중앙공조</li>
+                    </ul>
+                </div>
+
+                <div class="left-quick">
+                    <div class="q-btn">INTRO<small>인사말</small></div>
+                    <div class="q-btn">PRODUCT<small>제품안내</small></div>
+                    <div class="q-btn">Q & A<small>온라인문의</small></div>
+                    <div class="q-btn">MAP<small>오시는길</small></div>
+                </div>
+            </aside>
+        </div>
+        <div class="right">
+            <div class="slider">
+                <div class="slide-frame">
+                    <div class="slide">
+                        <img src="image/main01.jpg" alt="">
+                        <img src="image/main02.jpg" alt="">
+                        <img src="image/main03.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="banner">
+                <div class="banner-item">
+                    <img src="image/baner01.jpg" alt="">
+                </div>
+                <div class="banner-item">
+                    <img src="image/baner02.jpg" alt="">
+                </div>
+                <div class="banner-item">
+                    <img src="image/baner03.jpg" alt="">
+                </div>
+            </div>
+            <!-- 배너 하단 간단 안내 박스 -->
+            <div class="banner-sub">
+                <h3>빠른 상담이 필요하신가요?</h3>
+                <p>전문 상담원이 신속하게 도와드립니다.</p>
+                <a href="tel:01030352244">
+                    📞 바로 전화하기
+                </a>
+            </div>
+
+        </div>
+    </div>
+    <!-- 본문 -->
+    <main class="content">
+        <div class="breadcrumb">홈 &gt; 게시판 &gt; 설치사례</div>
+        <div class="board-title">
+            <h2>설치사례</h2>
+            <div style="color:#999; font-size:13px">설치사례 게시판입니다.</div>
+        </div>
+
+        <!-- 갤러리: 상단 큰 행 -->
+        <div class="gallery">
+            <!-- 큰 이미지 -->
+            <article class="card large">
+                <div class="thumb">큰 설치 사진 (샘플)</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:45:55</div>
+                </div>
+            </article>
+
+            <!-- 여러 작은 카드들 -->
+            <article class="card">
+                <div class="thumb">썸네일 1</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:45:21</div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="thumb">썸네일 1</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:45:21</div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="thumb">썸네일 1</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:45:21</div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="thumb">썸네일 1</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:45:21</div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="thumb">썸네일 1</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:45:21</div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="thumb">썸네일 1</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:45:21</div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="thumb">썸네일 1</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:45:21</div>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="thumb">썸네일 2</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:45:13</div>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="thumb">썸네일 3</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:45:03</div>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="thumb">썸네일 4</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:44:55</div>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="thumb">썸네일 5</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:44:46</div>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="thumb">썸네일 6</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:44:39</div>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="thumb">썸네일 7</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:44:30</div>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="thumb">썸네일 8</div>
+                <div class="card-body">
+                    <div class="card-title">포시즌시스템공조</div>
+                    <div class="meta">Posted by : 포시즌시스템공조<br />Date : 2025-04-08 16:44:22</div>
+                </div>
+            </article>
+
+        </div>
+    </main>
+    </div>
+    <div class="footer-1">
+        <footer>
+            <div class="footer-top">
+                회사정보 | 개인정보처리방침 | 이메일무단수집거부 | 찾아오시는길
+            </div>
+            <hr>
+            <div class="footer-bottom">
+                <a href="#" class="aa">
+                    상호명: 경기냉난시스템 | 대표자: 이도운 | 주소: 경기도 화성시 효행로1265번길 84 <br>
+                </a>
+                <a href="#" class="fax"><img src="image/free-icon-phone-94915.png" alt="">010-3035-2244</a>
+            </div>
+        </footer>
+    </div>
+    <div class="right_btn">
+        <ul class="lst_group">
+            <li>
+                <a href="tel:010-30352244">
+                    <img src="image/right_call02.png">
+                </a>
+            </li>
+            <li>
+                <a href="sms:010-30352244">
+                    <img src="image/right_sms.png">
+                </a>
+            </li>
+            <li>
+                <a href="http://qr.kakao.com/talk/A2fSn8falFC5gaf3sqtvv60ypqU-" target="_blank">
+                    <img src="image/right_kakao.png">
+                </a>
+            </li>
+        </ul>
+    </div>
+    <script src="js/jquery-1.12.3.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
